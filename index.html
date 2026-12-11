@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simonius</title>
+<style>
+  :root {
+    --bg: #0d1117;
+    --surface: #161b22;
+    --border: #30363d;
+    --text: #e6edf3;
+    --muted: #8b949e;
+    --accent: #58a6ff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .container { max-width: 720px; margin: 0 auto; padding: 4rem 1.5rem 3rem; }
+  header { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1rem; }
+  .avatar { width: 84px; height: 84px; border-radius: 50%; border: 2px solid var(--border); }
+  h1 { font-size: 1.9rem; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); }
+  h2 {
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 2.5rem 0 1rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.5rem;
+  }
+  .project {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.25rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    transition: border-color 0.15s ease;
+  }
+  .project:hover { border-color: var(--accent); }
+  .project a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  .project a:hover { text-decoration: underline; }
+  .project .desc { color: var(--muted); font-size: 0.9rem; text-align: right; }
+  .lang {
+    display: inline-block;
+    font-size: 0.75rem;
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.05rem 0.6rem;
+    margin-top: 0.35rem;
+  }
+  footer {
+    margin-top: 3rem;
+    color: var(--muted);
+    font-size: 0.85rem;
+    display: flex;
+    gap: 1.5rem;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 480px) {
+    .project { flex-direction: column; }
+    .project .desc { text-align: left; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <img class="avatar" src="https://avatars.githubusercontent.com/u/171082682?v=4" alt="Simonius avatar">
+    <div>
+      <h1>Simonius</h1>
+      <p class="tagline">Projects and code by Simonius</p>
+    </div>
+  </header>
+
+  <h2>Projects</h2>
+
+  <div class="project">
+    <div>
+      <a href="https://github.com/Simoniusss/pico-todo">pico-todo</a>
+      <span class="lang">Rust</span>
+      <br><span class="desc">A tiny to-do list for your terminal, stored as plain text.</span>
+    </div>
+  </div>
+
+  <div class="project">
+    <div>
+      <a href="https://github.com/Simoniusss/Artifex-Codicus">Artifex-Codicus</a>
+      <span class="lang">CSS</span>
+    </div>
+  </div>
+
+  <div class="project">
+    <div>
+      <a href="https://github.com/Simoniusss/Wisdom-Square">Wisdom-Square</a>
+      <span class="lang">HTML</span>
+    </div>
+  </div>
+
+  <div class="project">
+    <div>
+      <a href="https://github.com/Simoniusss/crazy-blog">crazy-blog</a>
+    </div>
+  </div>
+
+  <h2>Elsewhere</h2>
+  <footer>
+    <a href="https://github.com/Simoniusss">GitHub</a>
+  </footer>
+</div>
+</body>
+</html>
